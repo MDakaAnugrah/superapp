@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "@headlessui/react": "^2.2.7",
+    "@react-pdf/renderer": "^4.3.0",
+    "jsbarcode": "^3.12.1",
+    "multer": "^2.0.2",
+    "react-barcode": "^1.6.1",
+    "react-to-print": "^3.1.1",
+    "xlsx": "^0.18.5"
+  }
+}
